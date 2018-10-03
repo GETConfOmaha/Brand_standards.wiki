@@ -16,7 +16,9 @@ Welcome to the Brand_standards wiki!
 ## Digital
 
 
-## Print or digitally created asset(not code, or where text needs to be screen readable
+## Print 
+
+or digitally created asset(not code, or where text needs to be screen readable
 
 
 Gender Equity in Tech: it's not a request - Nimbus Mono Regular [downloadable on fontsquirrel](https://www.fontsquirrel.com/fonts/nimbus-mono)
