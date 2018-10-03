@@ -1,4 +1,6 @@
 Welcome to the Brand_standards wiki!
+[logo](#logo)
+[colors](#Colors)
 ## logos
 | Visual      | Also referenced as | Use  | warnings |
 | ------------- |:-------------:|:-----:| -----:|
