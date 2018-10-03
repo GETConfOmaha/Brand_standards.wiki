@@ -3,17 +3,20 @@ Welcome to the Brand_standards wiki!
 ## Colors
 
 ![blue color](https://github.com/GETConfOmaha/Brand_standards/blob/master/img/blue.png)
-.blue
-#0C3A5C;
- 
-.teal
-#00999E;
-    
-.green
-#A1C350;
+
+.blue #0C3A5C;
+
+![teal color](https://github.com/GETConfOmaha/Brand_standards/blob/master/img/teal.png) 
+
+.teal #00999E;
+
+![green color](https://github.com/GETConfOmaha/Brand_standards/blob/master/img/green.png)    
+
+.green #A1C350;
   
-.purple
-#643056;
+![purple color](https://github.com/GETConfOmaha/Brand_standards/blob/master/img/purple.png)
+
+.purple #643056;
 
 ## Font families
 
