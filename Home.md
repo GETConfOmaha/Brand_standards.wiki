@@ -16,9 +16,8 @@ Welcome to the Brand_standards wiki!
 ## Digital
 
 
-## Print 
+## Print or Flat asset
 
-or digitally created asset(not code, or where text needs to be screen readable
-
+Flat asset means it doesn't need to be screen readable text, asset created in photoshop or the like
 
 Gender Equity in Tech: it's not a request - Nimbus Mono Regular [downloadable on fontsquirrel](https://www.fontsquirrel.com/fonts/nimbus-mono)
