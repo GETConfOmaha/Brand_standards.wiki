@@ -4,7 +4,7 @@
 ## Digital
 Gender Equity in Tech: it's not a request - 'PT Mono', monospace; [google font, sans version](https://fonts.google.com/specimen/PT+Mono)
 Headers - 'PT Mono', monospace; font-size: 1.17em; _about 26 pixels._  [google font, sans version](https://fonts.google.com/specimen/PT+Mono)
-Body Copy - "helvetica" [already installed on computers]
+Body Copy - "Arial" [already installed on computers and google drive]
 
 
 ## Print or Flat asset
